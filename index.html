@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Chatbot</title>
+
+    <style>
+        body {
+            background-color: #f0f4f8;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            color: #243b53;
+        }
+
+        h1 {
+            font-size: 36px;
+        }
+
+        .chat {
+            max-width: 700px;
+            margin: 30px auto;
+            text-align: left;
+        }
+
+        .user {
+            background-color: #dbeafe;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 10px;
+            text-align: right;
+        }
+
+        .assistant {
+            background-color: white;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 10px;
+            line-height: 1.6;
+        }
+
+        input {
+            width: 350px;
+            max-width: 65%;
+            padding: 12px;
+            border: 1px solid gray;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+
+        button {
+            background-color: #426baf;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        form {
+            margin: 30px auto;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>AI Chatbot</h1>
+    <p>Your personal AI assistant</p>
+
+    <div class="chat">
+        <!-- CHAT -->
+    </div>
+
+    <form method="POST" action="/">
+        <input type="text"
+               name="user_input"
+               placeholder="Type your message..."
+               required
+               autofocus>
+
+        <button type="submit">Send</button>
+    </form>
+
+</body>
+</html>
